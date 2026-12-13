@@ -50,7 +50,7 @@ Rhythm & Rolls is an Android app that tracks gym workouts and BJJ sessions along
 
 
 ## ( -_•)ᡕᠵデᡁ᠊╾━💥 Project structure
-
+```
 app/src/main/
 ├── java/com/example/bloodstamina/
 │   ├── MainActivity.java          # Home: cycle card, streaks, chart, belt, logging actions
@@ -68,6 +68,7 @@ app/src/main/
     ├── raw/                       # Starting CSV data (see below)
     ├── layout/                    # Activities, list item, dialogs
     └── drawable/                  # Muscle illustrations, phase icons, mascot
+```
 
 ## ₍^. .^₎⟆ Data
 
