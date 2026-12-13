@@ -7,8 +7,6 @@ Rhythm & Rolls is an Android app that tracks gym workouts and BJJ sessions along
 <p align="center">
   <img src="screenshots/home.jpg" width="260" alt="Home screen with greeting, cycle phase and score chart"/>
   &nbsp;
-  <img src="screenshots/dashboard.jpg" width="260" alt="Cycle phase card, streaks, score chart and today's plan"/>
-  &nbsp;
   <img src="screenshots/lower_body.jpg" width="260" alt="Lower body exercise list with reps, kg and score"/>
 </p>
 
