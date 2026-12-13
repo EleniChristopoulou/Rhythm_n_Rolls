@@ -37,7 +37,7 @@ public class ExerciceActivity extends AppCompatActivity {
     private RecyclerView rvExercises;
     String ex_name;
     private List<CycleScoreChartView.Score> ex_scores;
-    private TextView chipUpper, chipLower, chipWarmup;
+    private TextView chipUpper, chipLower, chipWarmup, chipCardio;
     private TextView selectedChip;
 
     private List<Menstrual_Cycle> cycles;
@@ -171,6 +171,7 @@ public class ExerciceActivity extends AppCompatActivity {
         chipUpper = findViewById(R.id.upper);
         chipLower = findViewById(R.id.lower);
         chipWarmup = findViewById(R.id.warmup);
+        chipCardio = findViewById(R.id.cardio);
 
         selectedChip = chipLower; // default selected
         selectChip(chipUpper);
@@ -180,6 +181,7 @@ public class ExerciceActivity extends AppCompatActivity {
         chipUpper.setOnClickListener(chipClickListener);
         chipLower.setOnClickListener(chipClickListener);
         chipWarmup.setOnClickListener(chipClickListener);
+        chipCardio.setOnClickListener(chipClickListener);
 
     }
 
@@ -206,6 +208,8 @@ public class ExerciceActivity extends AppCompatActivity {
             filter_group = "Lower Body";
         } else if (chipId == R.id.warmup) {
             filter_group = "Warm Up";
+        } else if (chipId == R.id.cardio) {
+            filter_group = "Cardio";
         }
 
         List<Exercise> filteredExercises = filterExercisesByGroup(exercises, filter_group);

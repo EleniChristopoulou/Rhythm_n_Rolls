@@ -146,6 +146,7 @@ public class ExerciseAdapter extends RecyclerView.Adapter<ExerciseAdapter.Exerci
 
         } else if ("Overall".equalsIgnoreCase(muscle)) {
             holder.cbCompleted.setBackgroundResource(R.drawable.run);
+
         } else if ("Stretching".equalsIgnoreCase(muscle)) {
             holder.cbCompleted.setBackgroundResource(R.drawable.yoga);
         } else {
@@ -160,6 +161,13 @@ public class ExerciseAdapter extends RecyclerView.Adapter<ExerciseAdapter.Exerci
             exercise.setCompleted(isChecked);
             MaterialCardView card = (MaterialCardView) holder.itemView;
             TextView txtView = (TextView) holder.etScore;
+            EditText txtKgView = (EditText) holder.etKg;
+            EditText txtRepsView = (EditText) holder.etReps;
+
+            TextView reps_textview = (TextView) holder.reps;
+            TextView kg_textview = (TextView) holder.kg;
+            TextView mscl_gr_textview = (TextView) holder.tvExerciseSets;
+            TextView score_textview = (TextView) holder.score;
             if (isChecked) {
                 card.setCardBackgroundColor(
                         ContextCompat.getColor(
@@ -167,12 +175,33 @@ public class ExerciseAdapter extends RecyclerView.Adapter<ExerciseAdapter.Exerci
                                 R.color.accent
                         )
                 );
-                card.setAlpha(0.7f);
                 txtView.setTextColor(
                         ContextCompat.getColor(
                         holder.etScore.getContext(),
-                        R.color.secondary
+                        R.color.background
                 ));
+
+                txtKgView.setTextColor(
+                        ContextCompat.getColor(
+                                holder.etKg.getContext(),
+                                R.color.angry_pink
+                ));
+                txtKgView.setHintTextColor(
+                        ContextCompat.getColor(
+                                holder.etKg.getContext(),
+                                R.color.angry_pink
+                        ));
+
+                txtRepsView.setTextColor(
+                        ContextCompat.getColor(
+                                holder.etKg.getContext(),
+                                R.color.angry_pink
+                        ));
+                txtRepsView.setHintTextColor(
+                        ContextCompat.getColor(
+                                holder.etKg.getContext(),
+                                R.color.angry_pink
+                        ));
             } else {
                 card.setCardBackgroundColor(
                         ContextCompat.getColor(
@@ -180,13 +209,38 @@ public class ExerciseAdapter extends RecyclerView.Adapter<ExerciseAdapter.Exerci
                                 R.color.primary
                         )
                 );
-                card.setAlpha(1.0f);
                 txtView.setTextColor(
                         ContextCompat.getColor(
                                 holder.etScore.getContext(),
                                 R.color.accent
                         ));
+                txtKgView.setTextColor(
+                        ContextCompat.getColor(
+                                holder.etKg.getContext(),
+                                R.color.text
+                        ));
+                txtKgView.setHintTextColor(
+                        ContextCompat.getColor(
+                                holder.etKg.getContext(),
+                                R.color.text
+                        ));
+
+                txtRepsView.setTextColor(
+                        ContextCompat.getColor(
+                                holder.etKg.getContext(),
+                                R.color.text
+                        ));
+                txtRepsView.setHintTextColor(
+                        ContextCompat.getColor(
+                                holder.etKg.getContext(),
+                                R.color.text
+                        ));
             }
+
+            reps_textview.setAlpha(isChecked ? 1.0f : 0.6f);
+            kg_textview.setAlpha(isChecked ? 1.0f : 0.6f);
+            mscl_gr_textview.setAlpha(isChecked ? 1.0f : 0.6f);
+            score_textview.setAlpha(isChecked ? 1.0f : 0.6f);
         });
     }
 
@@ -200,7 +254,6 @@ public class ExerciseAdapter extends RecyclerView.Adapter<ExerciseAdapter.Exerci
         CheckBox cbCompleted;
         TextView tvExerciseName;
         TextView tvExerciseSets;
-        TextView tvExerciseWeight;
 
         EditText etReps;
         EditText etKg;
@@ -208,13 +261,18 @@ public class ExerciseAdapter extends RecyclerView.Adapter<ExerciseAdapter.Exerci
         TextWatcher repsWatcher;
         TextWatcher kgWatcher;
 
+        TextView reps, kg, score;
+
         public ExerciseViewHolder(@NonNull View itemView) {
             super(itemView);
 
             cbCompleted = itemView.findViewById(R.id.cbCompleted);
             tvExerciseName = itemView.findViewById(R.id.tvExerciseName);
             tvExerciseSets = itemView.findViewById(R.id.tvExerciseSets);
-            tvExerciseWeight = itemView.findViewById(R.id.tvExerciseSets);
+
+            reps = itemView.findViewById(R.id.reps);
+            kg = itemView.findViewById(R.id.kg);
+            score = itemView.findViewById(R.id.score);
 
             etReps = itemView.findViewById(R.id.etReps);
             etKg = itemView.findViewById(R.id.etKg);

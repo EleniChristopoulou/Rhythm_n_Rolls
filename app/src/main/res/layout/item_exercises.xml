@@ -83,6 +83,7 @@
                 android:textSize="16sp" />
 
             <TextView
+                android:id="@+id/reps"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:alpha="0.6"
@@ -93,33 +94,33 @@
             </LinearLayout>
 
             <LinearLayout
-                android:gravity="center_horizontal"
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
+                android:gravity="center_horizontal"
                 android:orientation="vertical">
 
-            <EditText
-                android:id="@+id/etKg"
-                android:layout_width="50dp"
-                android:layout_height="wrap_content"
-                android:background="#00000000"
-                android:gravity="center"
-                android:hint="0"
-                android:inputType="number"
-                android:maxLength="2"
-                android:padding="5dp"
-                android:textColor="@color/text"
-                android:textColorHint="@color/text"
-                android:textSize="16sp" />
+                <EditText
+                    android:id="@+id/etKg"
+                    android:layout_width="50dp"
+                    android:layout_height="wrap_content"
+                    android:background="#00000000"
+                    android:gravity="center"
+                    android:hint="0"
+                    android:inputType="number"
+                    android:maxLength="3"
+                    android:padding="5dp"
+                    android:textColor="@color/text"
+                    android:textColorHint="@color/text"
+                    android:textSize="16sp" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:alpha="0.6"
-                android:gravity="center"
-                android:text="KG"
-                android:textColor="@color/white"
-                android:textSize="7sp" />
+                <TextView
+                    android:id="@+id/kg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:alpha="0.6"
+                    android:text="KG"
+                    android:textColor="@color/white"
+                    android:textSize="7sp" />
 
             </LinearLayout>
 
@@ -142,6 +143,7 @@
                     android:textSize="16sp" />
 
                 <TextView
+                    android:id="@+id/score"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:alpha="0.6"

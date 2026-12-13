@@ -101,6 +101,11 @@
                     style="@style/WorkoutChip"
                     android:text="Warm Up" />
 
+                <TextView
+                    android:id="@+id/cardio"
+                    style="@style/WorkoutChip"
+                    android:text="Cardio" />
+
             </LinearLayout>
         </HorizontalScrollView>
 
