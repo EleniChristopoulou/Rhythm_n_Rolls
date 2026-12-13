@@ -43,7 +43,7 @@ Rhythm & Rolls is an Android app that tracks gym workouts and BJJ sessions along
 
 ---
 
-## 🛠 Tech stack
+## (ᵕ—ᴗ—) Tech stack
 
 | | |
 |---|---|
@@ -54,7 +54,7 @@ Rhythm & Rolls is an Android app that tracks gym workouts and BJJ sessions along
 | Storage | Local CSV files in the app's internal storage |
 | Build | Gradle (Kotlin DSL) |
 
-## 📁 Project structure
+## ( -_•)ᡕᠵデᡁ᠊╾━💥 Project structure
 
 ```
 app/src/main/
@@ -76,7 +76,7 @@ app/src/main/
     └── drawable/                  # Muscle illustrations, phase icons, mascot
 ```
 
-## 💾 Data
+## ₍^. .^₎⟆ Data
 
 All data stays on the device. When the app first runs, the starting CSV files in `res/raw/` are copied to internal storage, and from then on the app reads and writes those copies.
 
@@ -90,7 +90,7 @@ All data stays on the device. When the app first runs, the starting CSV files in
 
 To add your own exercises, add rows to `exercises.csv`, using an existing group (`Upper Body`, `Lower Body`, `Warm Up`, `Cardio`).
 
-## 🚀 Getting started
+## (๑ᵔ⤙ᵔ๑) Getting started
 
 1. Clone the repo:
    ```bash
@@ -102,14 +102,7 @@ To add your own exercises, add rows to `exercises.csv`, using an existing group 
 
 Before the first run, you can set the start date of your current cycle in `app/src/main/res/raw/cycle.csv`.
 
-## 🗺 Ideas for the future
-
-- [ ] Set the cycle start date and length inside the app
-- [ ] Export / back up data
-- [ ] Insights per phase (e.g. average score by phase)
-- [ ] Custom exercises from the UI
-
-## 👩‍💻 Author
+## 🪿 Author
 
 **Eleni Christopoulou**: [@EleniChristopoulou](https://github.com/EleniChristopoulou)
 
