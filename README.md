@@ -31,7 +31,7 @@ Rhythm & Rolls is an Android app that tracks gym workouts and BJJ sessions along
 
 ### (ノ｀Д´)ノ彡┻━┻ BJJ
 - **Log BJJ** records a BJJ session, scored from your current belt level.
-- **Upgrade Belt** adds a stripe. The belt on screen follows the IBJJF progression: **white → blue → purple → brown → black**, with 4 stripes per belt.
+- **Upgrade Belt** adds a stripe. The belt on screen follows the IBJJF progression: **white -> blue -> purple -> brown -> black**, with 4 stripes per belt.
 
 ### (￣^￣)ゞ Stats & insights
 - **"My score this cycle"** chart: the daily score for every day of the cycle, with phases shown as colored backgrounds. Arrows move between past cycles.
