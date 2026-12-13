@@ -10,8 +10,6 @@ Rhythm & Rolls is an Android app that tracks gym workouts and BJJ sessions along
   <img src="screenshots/lower_body.jpg" width="260" alt="Lower body exercise list with reps, kg and score"/>
 </p>
 
----
-
 ## ꧁⎝ 𓆩༺✧༻𓆪 ⎠꧂ Features
 
 ### ☾ Cycle tracking
@@ -39,8 +37,6 @@ Rhythm & Rolls is an Android app that tracks gym workouts and BJJ sessions along
 - **Streaks**: days in a row of training, plus separate counters for gym sessions and BJJ rolls.
 - After a streak of more than 5 days, the app suggests taking tomorrow off to rest.
 
----
-
 ## (ᵕ—ᴗ—) Tech stack
 
 | | |
@@ -54,7 +50,6 @@ Rhythm & Rolls is an Android app that tracks gym workouts and BJJ sessions along
 
 ## ( -_•)ᡕᠵデᡁ᠊╾━💥 Project structure
 
-```
 app/src/main/
 ├── java/com/example/bloodstamina/
 │   ├── MainActivity.java          # Home: cycle card, streaks, chart, belt, logging actions
@@ -72,7 +67,6 @@ app/src/main/
     ├── raw/                       # Starting CSV data (see below)
     ├── layout/                    # Activities, list item, dialogs
     └── drawable/                  # Muscle illustrations, phase icons, mascot
-```
 
 ## ₍^. .^₎⟆ Data
 
@@ -104,6 +98,4 @@ Before the first run, you can set the start date of your current cycle in `app/s
 
 **Eleni Christopoulou**: [@EleniChristopoulou](https://github.com/EleniChristopoulou)
 
----
-
-> *This app is a personal training log, not a medical tool.*
+> *This app is a personal training log*
