@@ -47,6 +47,7 @@ Rhythm & Rolls is an Android app that tracks gym workouts and BJJ sessions along
 | Charts | Custom `View` (`CycleScoreChartView`), no external chart library |
 | Storage | Local CSV files in the app's internal storage |
 | Build | Gradle (Kotlin DSL) |
+---
 
 ## ( -_•)ᡕᠵデᡁ᠊╾━💥 Project structure
 
